@@ -35,7 +35,7 @@ Alternatif: zip isi folder → upload zip → extract di File Manager (lebih cep
 
 ## Yang perlu diganti sebelum launch
 
-- [x] Email kontak: halo@cbusmultimedia.id (sudah diset)
+- [x] Email kontak: yoki.tea@cbusmultimedia.id (sudah diset)
 - [ ] Link Play Store / download nyata untuk tiap app (saat ini mengarah ke #kontak)
 - [ ] Screenshot BukuKasbon & AudioFlow (sekarang pakai ikon) kalau sudah ada
 - [ ] Artikel blog — 3 artikel di `blog/` masih contoh, tulis versi finalmu
