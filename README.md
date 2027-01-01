@@ -39,4 +39,8 @@ Alternatif: zip isi folder → upload zip → extract di File Manager (lebih cep
 - [ ] Link Play Store / download nyata untuk tiap app (saat ini mengarah ke #kontak)
 - [ ] Screenshot BukuKasbon & AudioFlow (sekarang pakai ikon) kalau sudah ada
 - [ ] Artikel blog — 3 artikel di `blog/` masih contoh, tulis versi finalmu
-- [ ] Social media link di footer (kalau ada)
+- [ ] Social media link di footer — URL-nya udah ada, tinggal pasang:
+  - Facebook: https://facebook.com/cbusofficial
+  - Instagram: https://instagram.com/cbusmultimedia
+  - YouTube: https://youtube.com/c/cbusmultimedia
+  - LinkedIn: https://linkedin.com/company/cbus-multimedia
